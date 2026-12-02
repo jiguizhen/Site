@@ -5,7 +5,7 @@ slug: "huanghelousongmenghaoranzhiguangling"
 description: "李白《黃鶴樓送孟浩然之廣陵》註釋與賞析。"
 tags: ["古詩"]
 cover:
-  image: "/img/huanghelousongmenghaoranzhiguangling/huanghelou.png"
+  image: "/img/huanghelousongmenghaoranzhiguangling/huanghelou.jpeg"
   alt: "黃鶴樓送孟浩然之廣陵"
   relative: false
 ---
